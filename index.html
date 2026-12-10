@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IKS Exam-Eve Study Hub — Units 1–4 Notes &amp; Revision Guide</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar" id="topbar">
+    <div class="topbar-inner">
+      <button class="brand-btn" id="nav-home-brand" data-route="home" type="button" aria-label="Go to Home Page">
+        <span class="brand-mark">ॐ</span>
+        <span class="brand-text">
+          <strong>IKS Study Hub</strong>
+          <small>Exam-Eve Notes &amp; Revision Guide</small>
+        </span>
+      </button>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <button class="nav-pill active" data-route="home" type="button">Home</button>
+        <div class="nav-divider" aria-hidden="true"></div>
+        <button class="nav-pill" data-route="unit-1" type="button">Unit 1</button>
+        <button class="nav-pill" data-route="unit-2" type="button">Unit 2</button>
+        <button class="nav-pill" data-route="unit-3" type="button">Unit 3</button>
+        <button class="nav-pill" data-route="unit-4" type="button">Unit 4</button>
+        <div class="nav-divider" aria-hidden="true"></div>
+        <button class="nav-pill nav-rg" data-route="revision-guide" type="button">Revision Guide</button>
+        <button class="nav-pill" data-route="question-banks" type="button">Question Banks</button>
+      </nav>
+
+      <div class="topbar-actions">
+        <div class="search-wrap">
+          <input
+            type="search"
+            id="global-search-input"
+            class="search-input"
+            placeholder="Search topic, term, Q..."
+            aria-label="Search across all notes, revision guide, and questions"
+            autocomplete="off"
+          />
+          <span class="search-shortcut" aria-hidden="true">/</span>
+          <div class="search-results" id="search-results" hidden></div>
+        </div>
+
+        <button class="icon-btn" id="theme-toggle" type="button" title="Toggle Night Study Mode" aria-label="Toggle dark mode">
+          <span id="theme-icon">🌙</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="app-shell" id="app-shell">
+    <!-- Dynamic route view mounts here -->
+  </main>
+
+  <button class="back-to-top" id="back-to-top" type="button" title="Back to top" hidden>↑ Top</button>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>
+        <strong>Indian Knowledge Systems (SHSBT26101 &amp; NITTTR Modules)</strong> — Concise, easy-English exam-eve study portal.
+      </p>
+      <p class="footer-sub">
+        All progress checkboxes &amp; quiz scores are saved automatically in your browser (100% offline-ready).
+      </p>
+    </div>
+  </footer>
+
+  <script src="data-units.js"></script>
+  <script src="data-revision.js"></script>
+  <script src="data-banks.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
